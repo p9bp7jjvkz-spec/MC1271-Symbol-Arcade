@@ -1,0 +1,15 @@
+*.exe
+*.dll
+*.pfx
+*.p12
+*.pem
+*.key
+*.cer
+*.crt
+*.snk
+*.obj
+*.o
+*.bmp
+*.zip
+*.pdb
+
